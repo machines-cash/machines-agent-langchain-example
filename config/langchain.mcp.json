@@ -1,0 +1,5 @@
+{
+  "name": "machines",
+  "url": "https://mcp.machines.cash/mcp",
+  "notes": "Use this MCP endpoint in your LangChain MCP transport setup."
+}

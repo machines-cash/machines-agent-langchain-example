@@ -1,0 +1,14 @@
+{
+  "name": "machines-agent-langchain-example",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "flow": "node src/create-disposable-card-and-pay.mjs",
+    "agent": "node src/run-agent.mjs"
+  },
+  "dependencies": {
+    "@langchain/openai": "^0.6.15",
+    "langchain": "^0.3.36"
+  }
+}
